@@ -72,4 +72,4 @@ El programa usa componentes de otros autores, cada uno con su propia licencia:
 
 ## 11. Contacto y ley aplicable
 
-Para pedir autorización, resolver dudas o pedir que se borren tus datos, escribe a clebermartinscnc@gmail.com. Los problemas del programa también se pueden enviar con el botón "Informar un problema". Estos términos se rigen por las leyes de Brasil. En caso de duda, prevalece la versión en portugués.
+Para pedir autorización, resolver dudas o pedir que se borren tus datos, escribe a clebermartinscnc@gmail.com. Los problemas del programa también se pueden enviar con el botón "Informar problema o idea". Estos términos se rigen por las leyes de Brasil. En caso de duda, prevalece la versión en portugués.
