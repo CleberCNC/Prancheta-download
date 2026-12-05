@@ -72,4 +72,4 @@ O programa usa componentes de outros autores, cada um com a sua própria licenç
 
 ## 11. Contato e lei aplicável
 
-Para pedir autorização, tirar dúvidas ou pedir que os seus dados sejam apagados, escreva para clebermartinscnc@gmail.com. Problemas do programa também podem ser enviados pelo botão "Relatar um problema". Este termo segue as leis do Brasil.
+Para pedir autorização, tirar dúvidas ou pedir que os seus dados sejam apagados, escreva para clebermartinscnc@gmail.com. Problemas do programa também podem ser enviados pelo botão "Relatar problema ou ideias". Este termo segue as leis do Brasil.
