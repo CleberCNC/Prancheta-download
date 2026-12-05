@@ -72,4 +72,4 @@ The program uses components from other authors, each under its own license:
 
 ## 11. Contact and governing law
 
-To ask for permission, ask questions or ask for your data to be deleted, write to clebermartinscnc@gmail.com. Program problems can also be sent with the "Report a problem" button. These terms are governed by the laws of Brazil. The Portuguese version prevails in case of doubt.
+To ask for permission, ask questions or ask for your data to be deleted, write to clebermartinscnc@gmail.com. Program problems can also be sent with the "Report a problem or idea" button. These terms are governed by the laws of Brazil. The Portuguese version prevails in case of doubt.
